@@ -7,7 +7,7 @@ const Terms = () => (
     <Link to="/" className="legal-back">← Back to home</Link>
     <header className="legal-header">
       <h1 className="legal-title">Terms and Conditions</h1>
-      <p className="legal-meta">Persona Sports · Last Updated: February 8, 2026 · Effective Date: February 8, 2026</p>
+      <p className="legal-meta">Persona Sports · Last Updated: September 27, 2026 · Effective Date: September 27, 2026</p>
     </header>
     <div className="legal-content">
       <p>Please read these Terms and Conditions ("Terms") carefully before using the Persona Sports mobile application (the "App") operated by Persona Sports ("we", "us", "our").</p>
@@ -30,7 +30,7 @@ const Terms = () => (
 
       <h2>2. ACCOUNTS</h2>
       <h3>2.1 Registration</h3>
-      <p>To use the App, you must create an account using a valid email address and password. You are responsible for:</p>
+      <p>To use the App beyond the limited guest experience, you must create an account using a valid email address and password, or sign in with Apple or Google. You are responsible for:</p>
       <ul>
         <li>Providing accurate registration information.</li>
         <li>Maintaining the confidentiality of your account credentials.</li>
@@ -59,6 +59,7 @@ const Terms = () => (
         <li>Use the App to generate content that promotes hate speech, violence, or discrimination.</li>
         <li>Resell, redistribute, or commercially exploit the App or its content without our prior written consent.</li>
         <li>Interfere with or disrupt the integrity or performance of the App or its related systems.</li>
+        <li>Generate fraudulent ad impressions or clicks, use automated tools, emulators, or multiple accounts to claim rewards, or otherwise manipulate the rewarded advertising feature.</li>
       </ul>
       <h3>3.2 Enforcement</h3>
       <p>We reserve the right to suspend or terminate your account, without notice, if we reasonably believe you have violated these Terms.</p>
@@ -72,8 +73,19 @@ const Terms = () => (
         <li>When the limit is reached, a cooldown period applies before additional messages can be sent.</li>
         <li>Specific limit amounts and cooldown durations may change at our discretion.</li>
       </ul>
-      <h3>4.3 Future Features</h3>
-      <p>We may introduce features that allow users to obtain additional messages (e.g., through watching advertisements). These features will be subject to additional terms as applicable.</p>
+      <h3>4.3 Rewarded Advertisements</h3>
+      <p>When you reach your message limit, signed-in users may choose to watch a rewarded video advertisement to receive additional messages. By using this feature, you agree that:</p>
+      <ul>
+        <li>Watching a rewarded advertisement is entirely optional. The App works without it; the standard cooldown still applies if you choose not to watch.</li>
+        <li>A completed view currently grants 10 additional messages, available once per limit period. The reward is granted only after the advertisement is completed and the view is confirmed by our advertising partner (Google AdMob).</li>
+        <li>Rewards have no monetary value, cannot be exchanged for cash or any other benefit, cannot be transferred between accounts, and expire when your limit period resets.</li>
+        <li>Advertisement availability is not guaranteed. If no advertisement is available, or a view cannot be confirmed, no reward is granted.</li>
+        <li>We may change the reward amount, frequency, or eligibility, or withdraw the feature, at any time.</li>
+        <li>We may withhold rewards or suspend your account if we reasonably suspect abuse of this feature (see section 3.1).</li>
+      </ul>
+
+      <h2>4A. ADVERTISING</h2>
+      <p>The App displays advertisements served by Google AdMob, including banner advertisements and optional rewarded video advertisements. Advertisements are provided by third parties. We do not endorse, and are not responsible for, the products, services, or content of advertisers, and any dealings you have with advertisers are solely between you and them. How advertising data is handled is described in our Privacy Policy.</p>
 
       <h2>5. INTELLECTUAL PROPERTY</h2>
       <h3>5.1 Our Property</h3>
@@ -91,7 +103,7 @@ const Terms = () => (
       <h3>6.2 No Guarantee of Availability</h3>
       <p>We do not guarantee that the App will be available at all times or without interruption. We may modify, suspend, or discontinue the App (or any part of it) at any time without notice.</p>
       <h3>6.3 Third-Party Services</h3>
-      <p>The App relies on third-party services (including AI providers, hosting platforms, and data sources). We are not responsible for the availability, accuracy, or performance of these third-party services.</p>
+      <p>The App relies on third-party services (including AI providers, advertising networks, hosting platforms, and data sources). We are not responsible for the availability, accuracy, or performance of these third-party services.</p>
 
       <h2>7. LIMITATION OF LIABILITY</h2>
       <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:</p>
