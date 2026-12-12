@@ -37,18 +37,20 @@
   right: 20px;
   top: 50%;
   transform: translateY(-50%);
-  color: #666;
+  /* Solid colour instead of #666 at 0.6 opacity. Composited over #0d0d0d
+     that landed at 1.93:1, and this block holds the Privacy / Terms /
+     Persona Drive links. #8a8a8a measures 5.63:1 on the same background. */
+  color: #8a8a8a;
   font-size: 0.8rem;
   font-family: 'Alumni Sans Pinstripe', sans-serif;
   writing-mode: vertical-rl;
   text-orientation: mixed;
   letter-spacing: 2px;
-  opacity: 0.6;
-  transition: opacity 0.3s ease;
+  transition: color 0.3s ease;
 }
 
 .copyright:hover {
-  opacity: 1;
+  color: #a8a8a8;
 }
 
 .copyright p {
@@ -60,19 +62,23 @@
 }
 
 .copyright .legal-links a {
-  color: #666;
+  /* Links sit brighter than the copyright line so they read as clickable.
+     #a8a8a8 is 8.17:1, the hover green is 9.09:1. */
+  color: #a8a8a8;
   text-decoration: none;
-  opacity: 0.6;
-  transition: opacity 0.3s ease;
+  transition: color 0.3s ease;
 }
 
 .copyright .legal-links a:hover {
-  opacity: 1;
   color: #79c27c;
+  /* Colour alone should not be the only signal that something is a link. */
+  text-decoration: underline;
 }
 
 .copyright .legal-sep {
-  opacity: 0.5;
+  /* #7a7a7a is 4.53:1 - just inside AA, and reads as a separator rather
+     than as part of either link. */
+  color: #7a7a7a;
 }
 
 /* Centered container with max-width */
@@ -1334,7 +1340,6 @@
     text-align: center;
     margin-top: 20px;
     letter-spacing: 1px;
-    opacity: 0.8;
   }
 
   .copyright .legal-links {
