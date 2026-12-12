@@ -594,7 +594,7 @@
 .project-header {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   margin-bottom: 15px;
 }
 
@@ -628,18 +628,21 @@
   font-family: 'Playfair Display', serif;
 }
 
-.project-category {
+/* "Live Now" plus the typing line, on a row of their own above the icon and
+   title. They used to share the title's row: the typing text's max-width set
+   the status column to a fixed 130px, and since "PERSONA" is one unbreakable
+   word the title could not shrink past it - it simply overflowed and printed
+   over the top. Giving the status its own row frees the full panel width for
+   the title, which is what it needs. */
+.project-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
   font-size: 0.75rem;
   color: #d40000;
-  opacity: 0.9;
   font-weight: 500;
-  text-align: right;
-  align-self: flex-start;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  /* Never squeeze the status column; the title shrinks first. */
-  flex-shrink: 0;
 }
 
 .progress-indicator {
@@ -1595,6 +1598,16 @@
    stacked content in it, so trim that first rather than let the copy spill
    out of the white panel. */
 @media (max-height: 700px) {
+  /* At 600px tall the 3-row tier hands each row ~170px, which is well under
+     what the cards need. overflow:hidden then silently ate the bottoms of
+     "Get In Touch", "Development Team" and "About Us" - five cards measured
+     overflowing here. Use the same treatment the <=1200px tier already uses:
+     drop the height cap and let the page scroll rather than hide content. */
+  .bento-container {
+    height: auto;
+    grid-template-rows: none;
+  }
+
   .project-header {
     margin-bottom: 8px;
   }

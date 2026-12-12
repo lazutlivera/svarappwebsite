@@ -182,6 +182,16 @@ const BentoGrid = () => {
         <div className="bento-card projects-card">
           <h2>Featured Project</h2>
           <div className="project-showcase">
+            {/* Status on its own row: "PERSONA" is one unbreakable word, so
+                squeezing the title column made it overflow straight on top of
+                the status instead of shrinking. */}
+            <div className="project-status">
+              <div className="progress-indicator">
+                <span className="progress-dot"></span>
+                Live Now
+              </div>
+              <div className="typing-text">AI-Powered Sports Chat</div>
+            </div>
             <div className="project-header">
               <img
                 src="/photos/persona-sports-icon.png"
@@ -191,13 +201,6 @@ const BentoGrid = () => {
               <div className="project-title">
                 <div>PERSONA</div>
                 <div>SPORTS</div>
-              </div>
-              <div className="project-category">
-                <div className="progress-indicator">
-                  <span className="progress-dot"></span>
-                  Live Now
-                </div>
-                <div className="typing-text">AI-Powered Sports Chat</div>
               </div>
             </div>
 
