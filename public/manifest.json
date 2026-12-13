@@ -1,0 +1,27 @@
+{
+  "name": "Svarapp - AI-Powered Mobile Apps",
+  "short_name": "Svarapp",
+  "description": "Svarapp - AI-Powered Mobile Applications",
+  "icons": [
+    {
+      "src": "photos/favicon/favicon-32x32.png",
+      "type": "image/png",
+      "sizes": "32x32"
+    },
+    {
+      "src": "photos/favicon/favicon-16x16.png",
+      "type": "image/png",
+      "sizes": "16x16"
+    },
+    {
+      "src": "photos/Logo.png",
+      "type": "image/png",
+      "sizes": "240x240",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#0a0a0a"
+}
