@@ -23,3 +23,6 @@ yarn-error.log*
 
 # netlify local state
 .netlify/state.json
+# Resolved config the CLI writes on deploy; contains an absolute local path
+# ("C:\\Users\\...\\build"), so it must not be committed.
+.netlify/netlify.toml
